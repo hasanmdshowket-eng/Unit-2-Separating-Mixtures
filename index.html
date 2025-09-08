@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Science Presentation: Separating Mixtures</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #f0f9ff; /* Light blue background */
+        }
+        .slide {
+            display: none;
+            min-height: 80vh; /* Make slides taller */
+            padding: 2rem;
+            border-radius: 2rem;
+            background: linear-gradient(135deg, #ffffff, #e0f2fe);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.5s ease-in-out;
+            color: #1e3a8a; /* Dark blue text */
+        }
+        .slide.active {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .slide-title {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #0c4a6e; /* Even darker blue for titles */
+            margin-bottom: 1rem;
+        }
+        .slide-subtitle {
+            font-size: 1.75rem;
+            font-weight: 400;
+            color: #075985;
+            margin-bottom: 2rem;
+        }
+        .slide-content {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            max-width: 800px;
+        }
+        .emoji {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        .nav-button {
+            background-color: #0ea5e9; /* Bright blue button */
+            color: white;
+            font-weight: 700;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: all 0.2s ease;
+        }
+        .nav-button:hover {
+            background-color: #0284c7;
+            transform: translateY(-2px);
+        }
+        .thai-text {
+            color: #3b82f6; /* Lighter blue for Thai text */
+            font-weight: 700;
+        }
+        table {
+            width: 100%;
+            margin-top: 1.5rem;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 2px solid #38bdf8;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+        th {
+            background-color: #7dd3fc;
+            color: #0c4a6e;
+        }
+        td {
+            background-color: #e0f2fe;
+        }
+    </style>
+</head>
+<body class="flex flex-col items-center justify-center min-h-screen p-4 sm:p-6">
+
+    <!-- Slide Container -->
+    <div id="presentation-container" class="w-full max-w-4xl">
+
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <div class="emoji">🧪✨</div>
+            <h1 class="slide-title">Separating Mixtures</h1>
+            <h2 class="slide-subtitle">การแยกสารผสม</h2>
+            <p class="slide-content">A Science Adventure for Grade 8! 🚀</p>
+        </div>
+
+        <!-- Slide 2: What is a Mixture? -->
+        <div class="slide">
+            <div class="emoji">🤔❓</div>
+            <h1 class="slide-title">What is a Mixture?</h1>
+            <h2 class="slide-subtitle">สารผสมคืออะไร?</h2>
+            <p class="slide-content">A mixture is made of two or more substances that are physically mixed but NOT chemically bonded. <br> (สารผสมประกอบด้วยสารตั้งแต่ 2 ชนิดขึ้นไปผสมกันทางกายภาพ แต่ไม่ได้รวมกันทางเคมี) <br> Think of salty water 🧂💧 or a fruit salad! 🍓🍌</p>
+        </div>
+
+        <!-- Slide 3: Why Separate? -->
+        <div class="slide">
+            <div class="emoji">🎯💡</div>
+            <h1 class="slide-title">Why do we separate mixtures?</h1>
+            <h2 class="slide-subtitle">ทำไมเราต้องแยกสารผสม?</h2>
+            <p class="slide-content">We separate mixtures to get pure substances that we need. For example, getting clean drinking water from muddy water, or salt from the sea! <br> (เราแยกสารเพื่อให้ได้สารบริสุทธิ์ที่เราต้องการ เช่น การทำน้ำขุ่นให้ใส หรือการแยกเกลือออกจากน้ำทะเล)</p>
+        </div>
+
+        <!-- Slide 4: Method 1 - Evaporation -->
+        <div class="slide">
+            <div class="emoji">🔥💨</div>
+            <h1 class="slide-title">Method 1: Evaporation</h1>
+            <h2 class="slide-subtitle">วิธีที่ 1: การระเหย (<span class="thai-text">kan ra-hoei</span>)</h2>
+            <p class="slide-content">This method separates a dissolved solid from a liquid. It's perfect for mixtures like salt water!</p>
+        </div>
+
+        <!-- Slide 5: How Evaporation Works -->
+        <div class="slide">
+            <div class="emoji">💧➡️☁️</div>
+            <h1 class="slide-title">How Evaporation Works</h1>
+            <h2 class="slide-subtitle">การระเหยทำงานอย่างไร?</h2>
+            <p class="slide-content">When we heat a solution, the liquid (solvent) turns into a gas (vapor) and escapes, leaving the solid (solute) behind. <br> (เมื่อเราให้ความร้อนกับสารละลาย ของเหลวจะกลายเป็นไอและระเหยไป เหลือแต่ของแข็งทิ้งไว้)</p>
+            <img src="https://placehold.co/600x200/e0f2fe/0c4a6e?text=Solution+%E2%86%92+Heat+%E2%86%92+Vapor+%2B+Solid" alt="Evaporation Diagram" class="mt-4 rounded-lg shadow-md">
+        </div>
+
+        <!-- Slide 6: Evaporation Experiment -->
+        <div class="slide">
+            <div class="emoji">👩‍🔬👨‍🔬</div>
+            <h1 class="slide-title">Evaporation Experiment</h1>
+            <h2 class="slide-subtitle">การทดลองเรื่องการระเหย</h2>
+            <p class="slide-content">In the lab, we can heat solutions like saline (น้ำเกลือ), syrup (น้ำเชื่อม), and vinegar (น้ำส้มสายชู) to see what solid is left behind. Some liquids, like rubbing alcohol, evaporate completely!</p>
+        </div>
+
+        <!-- Slide 7: Evaporation in Real Life -->
+        <div class="slide">
+            <div class="emoji">🌊☀️🧂</div>
+            <h1 class="slide-title">Real Life Evaporation</h1>
+            <h2 class="slide-subtitle">การระเหยในชีวิตจริง</h2>
+            <p class="slide-content">Making salt from seawater is a perfect example! The sun heats the water in large salt farms (<span class="thai-text">นาเกลือ</span>), the water evaporates, and pure salt crystals are left for us to use.</p>
+        </div>
+
+        <!-- Slide 8: Method 2 - Crystallization -->
+        <div class="slide">
+            <div class="emoji">💎✨</div>
+            <h1 class="slide-title">Method 2: Crystallization</h1>
+            <h2 class="slide-subtitle">วิธีที่ 2: การตกผลึก (<span class="thai-text">kan tok-pha-luek</span>)</h2>
+            <p class="slide-content">This method is used to get very PURE solid crystals from a saturated solution. It's like magic, but it's science!</p>
+        </div>
+
+        <!-- Slide 9: How Crystallization Works -->
+        <div class="slide">
+            <div class="emoji">🧊🧊🧊</div>
+            <h1 class="slide-title">How Crystallization Works</h1>
+            <h2 class="slide-subtitle">การตกผลึกทำงานอย่างไร?</h2>
+            <p class="slide-content">When a hot, concentrated solution cools down, the solid particles arrange themselves into a fixed, repeating pattern, forming beautiful crystals. Slow cooling makes bigger crystals! ❄️</p>
+        </div>
+
+        <!-- Slide 10: Crystal Shapes! -->
+        <div class="slide">
+            <div class="emoji">💠🔶🔷</div>
+            <h1 class="slide-title">Crystals Have Shapes!</h1>
+            <h2 class="slide-subtitle">ผลึกมีรูปทรงนะ!</h2>
+            <p class="slide-content">Different substances form different crystal shapes. <br> • Salt (เกลือ) = Cubic (ลูกบาศก์) <br> • Copper Sulfate (จุนสี) = Orthorhombic (ออร์โธรอมบิก) <br> • Alum (สารส้ม) = Octahedral (ทรงแปดหน้า)</p>
+        </div>
+        
+        <!-- Slide 11: Evaporation vs. Crystallization -->
+        <div class="slide">
+            <div class="emoji">🆚</div>
+            <h1 class="slide-title">Evaporation vs. Crystallization</h1>
+            <h2 class="slide-subtitle">การระเหย vs การตกผลึก</h2>
+            <table class="slide-content">
+                <thead>
+                    <tr>
+                        <th>Feature (คุณสมบัติ)</th>
+                        <th>Evaporation (การระเหย)</th>
+                        <th>Crystallization (การตกผลึก)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Goal (เป้าหมาย)</td>
+                        <td>Get the solid (often fast)</td>
+                        <td>Get PURE solid crystals</td>
+                    </tr>
+                    <tr>
+                        <td>Process (กระบวนการ)</td>
+                        <td>Heat until all liquid is gone</td>
+                        <td>Cool a hot, saturated solution</td>
+                    </tr>
+                    <tr>
+                        <td>Product (ผลิตภัณฑ์)</td>
+                        <td>Solid residue (อาจไม่บริสุทธิ์)</td>
+                        <td>Pure crystals (ผลึกบริสุทธิ์) ✨</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Slide 12: Method 3 - Distillation -->
+        <div class="slide">
+            <div class="emoji">⚗️💧</div>
+            <h1 class="slide-title">Method 3: Distillation</h1>
+            <h2 class="slide-subtitle">วิธีที่ 3: การกลั่น (<span class="thai-text">kan klan</span>)</h2>
+            <p class="slide-content">Distillation is used to separate a liquid from a solution, or to separate two liquids with different boiling points.</p>
+        </div>
+
+        <!-- Slide 13: How Distillation Works -->
+        <div class="slide">
+            <div class="emoji">🔥➡️💧</div>
+            <h1 class="slide-title">How Distillation Works</h1>
+            <h2 class="slide-subtitle">การกลั่นทำงานอย่างไร?</h2>
+            <p class="slide-content">It's a two-step process: <br> 1. **Evaporation:** Heat the mixture to turn one liquid into vapor. <br> 2. **Condensation:** Cool the vapor back into a pure liquid and collect it. <br> (ระเหยแล้วควบแน่น!)</p>
+        </div>
+        
+        <!-- Slide 14: Summary -->
+        <div class="slide">
+            <div class="emoji">📝✅</div>
+            <h1 class="slide-title">Let's Recap!</h1>
+            <h2 class="slide-subtitle">ทบทวนกันหน่อย!</h2>
+            <p class="slide-content">
+                <strong>Evaporation (การระเหย):</strong> Liquid to gas, leaves solid behind. 🔥<br>
+                <strong>Crystallization (การตกผลึก):</strong> Forms pure solid crystals from a solution. 💎<br>
+                <strong>Distillation (การกลั่น):</strong> Separates liquids by boiling and cooling. ⚗️
+            </p>
+        </div>
+
+        <!-- Slide 15: Q&A -->
+        <div class="slide">
+            <div class="emoji">🙋‍♀️🙋‍♂️</div>
+            <h1 class="slide-title">Thank You!</h1>
+            <h2 class="slide-subtitle">ขอบคุณครับ/ค่ะ</h2>
+            <p class="slide-content">Any Questions? / มีคำถามไหม?</p>
+        </div>
+
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="mt-8 flex space-x-4">
+        <button id="prev-btn" class="nav-button">⬅️ Previous (ก่อนหน้า)</button>
+        <button id="next-btn" class="nav-button">Next (ถัดไป) ➡️</button>
+    </div>
+
+    <script>
+        // JavaScript for slide navigation
+        const slides = document.querySelectorAll('.slide');
+        const prevBtn = document.getElementById('prev-btn');
+        const nextBtn = document.getElementById('next-btn');
+        let currentSlide = 0;
+
+        function showSlide(index) {
+            // Hide all slides
+            slides.forEach(slide => {
+                slide.classList.remove('active');
+            });
+            // Show the target slide
+            slides[index].classList.add('active');
+            
+            // Update button visibility
+            prevBtn.style.visibility = index === 0 ? 'hidden' : 'visible';
+            nextBtn.style.visibility = index === slides.length - 1 ? 'hidden' : 'visible';
+        }
+
+        nextBtn.addEventListener('click', () => {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        });
+
+        // Initialize the first slide
+        showSlide(currentSlide);
+    </script>
+
+</body>
+</html>
